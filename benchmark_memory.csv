@@ -1,0 +1,7 @@
+Tier,Type,Seq_Len,Time_ms
+1K,unaligned,1000,1.480
+1K,aligned,1024,1.507
+2K,unaligned,2000,4.540
+2K,aligned,2048,4.656
+4K,unaligned,4000,15.012
+4K,aligned,4096,15.486
